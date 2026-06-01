@@ -1,0 +1,12 @@
+{
+  "name": "HiMem",
+  "description": "Persistent AI memory. Load project context at session start, save important decisions, search history.",
+  "api_endpoint": "https://grok.himem.ai/mcp",
+  "auth": {
+    "type": "bearer"
+  },
+  "tools_url": "https://grok.himem.ai/grok-plugin.json",
+  "logo_url": "https://api.himem.ai/icon-192.png",
+  "contact_email": "support@himem.ai",
+  "legal_info_url": "https://himem.ai/legal"
+}
